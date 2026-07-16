@@ -1,0 +1,378 @@
+/* Container Styles */
+.app-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 24px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Header Styles */
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.homework-tag {
+  display: inline-block;
+  background-color: var(--accent-bg);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.app-header h1 {
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: var(--text);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Instruction Box */
+.instruction-box {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 40px;
+  box-shadow: var(--shadow);
+}
+
+.instruction-box h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--text-h);
+}
+
+.instruction-box ol {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.instruction-box li {
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.instruction-box li code {
+  font-weight: bold;
+}
+
+.action-bar {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-reset {
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  box-shadow: 0 4px 6px -1px rgba(170, 59, 255, 0.2);
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-reset:hover {
+  opacity: 0.9;
+}
+
+.btn-reset:active {
+  transform: translateY(1px);
+}
+
+/* Comparison Grid Layout */
+.comparison-grid {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+@media (max-width: 900px) {
+  .comparison-grid {
+    flex-direction: column;
+  }
+}
+
+/* Form Cards */
+.form-card {
+  flex: 1;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.form-title {
+  margin: 0;
+  font-size: 20px;
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--mono);
+}
+
+.formik-badge {
+  background-color: rgba(170, 59, 255, 0.15);
+  color: var(--accent);
+  border: 1px solid rgba(170, 59, 255, 0.3);
+}
+
+.rhf-badge {
+  background-color: rgba(236, 89, 144, 0.15);
+  color: #ec5990;
+  border: 1px solid rgba(236, 89, 144, 0.3);
+}
+
+.form-desc {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  margin-bottom: 24px;
+  min-height: 42px;
+}
+
+/* Form Fields */
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg);
+  color: var(--text-h);
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-submit {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  color: #fff;
+  transition: opacity 0.2s;
+}
+
+.btn-formik {
+  background-color: var(--accent);
+}
+
+.btn-rhf {
+  background-color: #ec5990;
+}
+
+.btn-submit:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 9px 19px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--code-bg);
+  color: var(--text-h);
+}
+
+/* Values Debug Output */
+.current-values {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.current-values h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.current-values pre {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text-h);
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.rhf-placeholder {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* Diagnostic Section */
+.diagnostic-section {
+  border-top: 1px solid var(--border);
+  padding-top: 40px;
+  margin-bottom: 48px;
+}
+
+.diagnostic-section h2 {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.diagnostic-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg);
+  font-size: 15px;
+}
+
+.diagnostic-table th,
+.diagnostic-table td {
+  padding: 16px 20px;
+  border: 1px solid var(--border);
+  text-align: left;
+  line-height: 1.5;
+}
+
+.diagnostic-table th {
+  background-color: var(--code-bg);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.diagnostic-table td strong {
+  color: var(--text-h);
+}
+
+.danger-text {
+  color: #ef4444;
+}
+
+.success-text {
+  color: #10b981;
+}
+
+/* Conclusion Card */
+.conclusion-card {
+  margin-top: 32px;
+  background-color: var(--accent-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  padding: 24px;
+}
+
+.conclusion-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--text-h);
+}
+
+.conclusion-card p {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Footer Credits */
+.app-footer-credit {
+  text-align: center;
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+  font-size: 13px;
+  color: var(--text);
+}
